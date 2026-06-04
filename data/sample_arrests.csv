@@ -1,0 +1,61 @@
+arrest_date,charge,age,gender,race,charge_category,disposition,zip_code,precinct
+2022-01-05,Aggravated Assault,28,Male,Black,Violent Crime,Convicted,10001,1
+2022-01-12,Drug Possession - Marijuana,22,Male,Hispanic,Drug Offense,Dismissed,10002,2
+2022-01-18,Grand Larceny,35,Female,White,Property Crime,Pending,10003,3
+2022-02-03,DUI - Alcohol,41,Male,White,DUI/Traffic,Convicted,10001,1
+2022-02-14,Armed Robbery,30,Male,Black,Violent Crime,Convicted,10004,4
+2022-02-20,Fraudulent Check,45,Female,White,Property Crime,Pending,10005,5
+2022-03-01,Assault with Intent,27,Male,Hispanic,Violent Crime,Convicted,10006,6
+2022-03-15,Cocaine Possession,33,Male,Black,Drug Offense,Dismissed,10002,2
+2022-03-22,Burglary,24,Male,White,Property Crime,Convicted,10007,7
+2022-04-01,Wire Fraud,52,Male,White,White Collar,Pending,10008,8
+2022-04-10,Domestic Violence,31,Male,Hispanic,Violent Crime,Convicted,10001,1
+2022-04-25,Disorderly Conduct,19,Male,Black,Public Order,Dismissed,10003,3
+2022-05-05,DUI - Drugs,38,Female,White,DUI/Traffic,Convicted,10009,9
+2022-05-18,Shoplifting,26,Female,Asian,Property Crime,Dismissed,10010,10
+2022-05-30,Illegal Weapon Possession,22,Male,Black,Weapons,Convicted,10004,4
+2022-06-08,Drug Distribution - Heroin,29,Male,Hispanic,Drug Offense,Convicted,10002,2
+2022-06-15,Embezzlement,48,Female,White,White Collar,Pending,10005,5
+2022-06-28,Vandalism,20,Male,White,Property Crime,Dismissed,10006,6
+2022-07-04,Assault and Battery,34,Male,Black,Violent Crime,Convicted,10001,1
+2022-07-19,Reckless Driving,25,Male,Hispanic,DUI/Traffic,Dismissed,10007,7
+2022-08-02,Identity Theft,44,Female,White,Property Crime,Pending,10008,8
+2022-08-14,Drug Possession - Meth,31,Male,White,Drug Offense,Convicted,10009,9
+2022-08-25,Aggravated Battery,27,Male,Black,Violent Crime,Convicted,10010,10
+2022-09-07,Trespassing,18,Male,White,Public Order,Dismissed,10001,1
+2022-09-18,Weapons Trafficking,36,Male,Hispanic,Weapons,Convicted,10002,2
+2022-10-02,Sexual Assault,29,Male,Black,Violent Crime,Convicted,10003,3
+2022-10-15,Tax Evasion,55,Male,White,White Collar,Pending,10004,4
+2022-10-28,Drug Possession - Cocaine,23,Female,Hispanic,Drug Offense,Dismissed,10005,5
+2022-11-08,Auto Theft,26,Male,Black,Property Crime,Convicted,10006,6
+2022-11-20,Loitering,17,Male,White,Public Order,Dismissed,10007,7
+2023-01-10,Aggravated Assault,31,Male,Black,Violent Crime,Convicted,10001,1
+2023-01-22,Drug Possession - Marijuana,19,Male,White,Drug Offense,Dismissed,10002,2
+2023-02-05,Burglary,28,Male,Hispanic,Property Crime,Convicted,10003,3
+2023-02-18,DUI - Alcohol,43,Male,White,DUI/Traffic,Convicted,10004,4
+2023-03-01,Fraud - Credit Card,38,Female,White,Property Crime,Pending,10005,5
+2023-03-14,Domestic Violence,35,Male,Black,Violent Crime,Convicted,10006,6
+2023-04-02,Cocaine Possession,25,Male,Hispanic,Drug Offense,Convicted,10007,7
+2023-04-20,Arson,40,Male,White,Property Crime,Convicted,10008,8
+2023-05-08,Insider Trading,58,Male,White,White Collar,Pending,10009,9
+2023-05-22,Disorderly Conduct,21,Female,Black,Public Order,Dismissed,10010,10
+2023-06-10,Armed Robbery,27,Male,Black,Violent Crime,Convicted,10001,1
+2023-06-25,Gun Possession,22,Male,Hispanic,Weapons,Convicted,10002,2
+2023-07-09,Grand Larceny,32,Female,White,Property Crime,Pending,10003,3
+2023-07-21,DUI - Drugs,37,Male,White,DUI/Traffic,Convicted,10004,4
+2023-08-05,Money Laundering,50,Male,White,White Collar,Pending,10005,5
+2023-08-18,Aggravated Battery,26,Male,Black,Violent Crime,Convicted,10006,6
+2023-09-02,Heroin Possession,30,Male,Hispanic,Drug Offense,Convicted,10007,7
+2023-09-15,Shoplifting,24,Female,Asian,Property Crime,Dismissed,10008,8
+2023-10-08,Sexual Assault,33,Male,Black,Violent Crime,Convicted,10009,9
+2023-10-22,Vandalism,19,Male,White,Property Crime,Dismissed,10010,10
+2024-01-07,Aggravated Assault,29,Male,Black,Violent Crime,Convicted,10001,1
+2024-01-20,Drug Distribution,26,Male,Hispanic,Drug Offense,Convicted,10002,2
+2024-02-04,Burglary,31,Male,White,Property Crime,Convicted,10003,3
+2024-02-17,DUI - Alcohol,45,Male,White,DUI/Traffic,Convicted,10004,4
+2024-03-05,Wire Fraud,54,Female,White,White Collar,Pending,10005,5
+2024-03-19,Domestic Violence,38,Male,Black,Violent Crime,Convicted,10006,6
+2024-04-08,Cocaine Possession,22,Male,Hispanic,Drug Offense,Dismissed,10007,7
+2024-04-22,Theft,23,Female,Black,Property Crime,Pending,10008,8
+2024-05-06,Weapons Possession,28,Male,Hispanic,Weapons,Convicted,10009,9
+2024-05-20,Disorderly Conduct,20,Male,White,Public Order,Dismissed,10010,10
